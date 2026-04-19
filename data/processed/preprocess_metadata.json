@@ -1,0 +1,66 @@
+{
+  "n_rows": 15450,
+  "n_columns": 21,
+  "columns": [
+    "is_free",
+    "release_year",
+    "release_month",
+    "windows",
+    "mac",
+    "linux",
+    "price_final",
+    "genres_text",
+    "categories_text",
+    "developers_text",
+    "publishers_text",
+    "primary_developer",
+    "primary_publisher",
+    "pc_requirements_min_text",
+    "pc_requirements_rec_text",
+    "has_pc_requirements",
+    "has_recommended_requirements",
+    "min_ram_gb",
+    "min_storage_gb",
+    "min_cpu_ghz",
+    "positive_review_percentage"
+  ],
+  "target": "positive_review_percentage",
+  "candidate_numeric_features": [
+    "price_final",
+    "release_year",
+    "release_month",
+    "min_ram_gb",
+    "min_storage_gb",
+    "min_cpu_ghz"
+  ],
+  "candidate_boolean_features": [
+    "is_free",
+    "windows",
+    "mac",
+    "linux",
+    "has_pc_requirements",
+    "has_recommended_requirements"
+  ],
+  "candidate_categorical_features": [
+    "primary_developer",
+    "primary_publisher"
+  ],
+  "candidate_multilabel_features": [
+    "genres_text",
+    "categories_text",
+    "developers_text",
+    "publishers_text"
+  ],
+  "dropped_leakage_feature_columns": [
+    "total_negative_reviews",
+    "total_positive_reviews",
+    "total_reviews"
+  ],
+  "dropped_non_useful_columns": [
+    "appid",
+    "name",
+    "price_currency",
+    "release_date",
+    "type"
+  ]
+}

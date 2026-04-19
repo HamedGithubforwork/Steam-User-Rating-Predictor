@@ -1,0 +1,25 @@
+{
+  "input_file": "data\\processed\\model_input.csv",
+  "target": "positive_review_percentage",
+  "split_sizes": {
+    "train_rows": 10814,
+    "validation_rows": 2318,
+    "test_rows": 2318
+  },
+  "models_ran": [
+    "linear_tabular",
+    "random_forest",
+    "xgboost",
+    "lightgbm",
+    "gradient_boosting",
+    "shallow_tree",
+    "median_baseline",
+    "price_only_linear",
+    "mean_baseline"
+  ],
+  "excluded_non_feature_columns": [
+    "pc_requirements_min_text",
+    "pc_requirements_rec_text",
+    "positive_review_percentage"
+  ]
+}
